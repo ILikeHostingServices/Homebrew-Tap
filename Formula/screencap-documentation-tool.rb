@@ -3,8 +3,8 @@
 class ScreencapDocumentationTool < Formula
   desc "Turns screen recordings into step-by-step screenshot documentation"
   homepage "https://github.com/ILikeHostingServices/Screencap-Documentation-Tool"
-  url "https://github.com/ILikeHostingServices/Screencap-Documentation-Tool/archive/refs/tags/v1.36.1.tar.gz"
-  sha256 "77afa84f6fe2c487d09e3301cb770cd4f7dd30449c10646f225e0ca14a4b126f"
+  url "https://github.com/ILikeHostingServices/Screencap-Documentation-Tool/archive/refs/tags/v1.36.2.tar.gz"
+  sha256 "e13280fe444040046d8416c5dc444b4938fafc62caef15a40c60aece2c926e69"
   license "MIT"
 
   depends_on "ffmpeg"
